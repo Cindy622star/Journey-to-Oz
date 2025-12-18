@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Journey to OZ</title>
+    <link rel="icon" href="images/Wicked.png">
+
+    <!-- Bootstrap & FontAwesome -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* navbar */
+        .navbar, .navbar-fixed-top {
+            background-color: #4ea71b !important;
+            border: none !important;
+            box-shadow: none !important;
+        }
+
+        /* text color*/
+        .navbar-nav > li > a {
+            color: #ffffff !important;
+            font-weight: bold !important;
+            background-color: #4ea71b !important;
+        }
+
+        /* mouse*/
+        .navbar-nav > li > a:hover,
+        .navbar-nav > li > a:focus,
+        .navbar-nav > li > a:active {
+            color: #f9cc1a !important;
+            background-color: #058007 !important;
+        }
+
+        /*page*/
+        .navbar-nav > li.active > a {
+            color: #FFD700 !important;
+            background-color: #058007 !important;
+        }
+
+        /* LOGO*/
+        .navbar-brand {
+            color: #ffffff !important;
+        }
+        .navbar-brand:hover {
+            color: #FFD700 !important;
+        }
+
+        /* phone*/
+        .navbar-toggle {
+            border-color: #ffffff !important;
+        }
+        .navbar-toggle .icon-bar {
+            background-color: #4ea71b !important;
+        }
+
+        /* Slider */
+        .item-first {
+            background: url('images/slider-image-1-1466x824.png') no-repeat center center;
+            background-size: cover;
+            height: 824px;
+            position: relative;
+            color: #fff;
+        }
+
+        .item-second {
+            background: url('images/slider-2.jpg') no-repeat center center;
+            background-size: cover;
+            height: 600px;
+            position: relative;
+            color: #fff;
+        }
+
+        .item-third {
+            background: url('images/slider-3.jpg') no-repeat center center;
+            background-size: cover;
+            height: 600px;
+            position: relative;
+            color: #fff;
+        }
+
+        /*text block*/
+        .caption {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 50px;
+            color: #fff;
+        }
+
+        .caption h1 {
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        .caption h3 {
+            font-size: 20px;
+            margin-top: 15px;
+        }
+        #contact {
+    background-color: #c19f26; 
+    padding: 60px 0;  
+}
+#form-submit {
+    background-color: #058007;  
+    color: #ffffff;          
+    border: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#form-submit:hover {
+    background-color: #c19f26; 
+    color: #000000;
+}
+html, body {
+    background-color: #1b4569 !important; 
+}
+    </style>
+</head>
+
+<body id="top" data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
+
+    <!-- PRE LOADER -->
+    <section class="preloader">
+        <div class="spinner">
+            <span class="spinner-rotate"></span>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="navbar custom-navbar navbar-fixed-top" role="navigation">
+        <div class="container">
+            <div class="navbar-header">
+                <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="icon icon-bar"></span>
+                    <span class="icon icon-bar"></span>
+                    <span class="icon icon-bar"></span>
+                </button>
+                <a href="#" class="navbar-brand">A Wonderful Journey to OZ</a>
+            </div>
+            <div class="collapse navbar-collapse">
+                <ul class="nav navbar-nav navbar-nav-first">
+                    <li class="active"><a href="index.html">Home</a></li>
+                    <li><a href="blog-posts.html">Magic</a></li>
+                    <li><a href="about-us.html">Friendship</a></li>
+                    <li><a href="team.html">Fate</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOME / SLIDER -->
+    <section id="home">
+        <div class="row">
+            <div class="owl-carousel owl-theme home-slider">
+
+               
+                <div class="item item-first">
+                    <div class="caption">
+                        <div class="container">
+                            <div class="col-md-6 col-sm-12">
+                                <h1>Magic</h1>
+                                <h3>Where everything strarted</h3>
+                                <a href="blog-posts.html" class="section-btn btn btn-default">Read Story</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="item item-second">
+                    <div class="caption">
+                        <div class="container">
+                            <div class="col-md-6 col-sm-12">
+                                <h1>Friendship</h1>
+                                <h3>How everything began</h3>
+                                <a href="blog-posts.html" class="section-btn btn btn-default">Read Story</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="item item-third">
+                    <div class="caption">
+                        <div class="container">
+                            <div class="col-md-6 col-sm-12">
+                                <h1>Fate</h1>
+                                <h3>What was defied</h3>
+                                <a href="blog-posts.html" class="section-btn btn btn-default">Read Story</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-sm-12">
+                    <form id="contact-form" role="form" action="" method="post">
+                        <div class="section-title">
+                            <h2>Share your story<small>we love conversations. let us talk!</small></h2>
+                        </div>
+                        <div class="col-md-12 col-sm-12">
+                            <input type="text" class="form-control" placeholder="Who you are" name="name" required>
+                            <input type="email" class="form-control" placeholder="Enter to get your invitation" name="email" required>
+                            <textarea class="form-control" rows="6" placeholder="Tell us about your heart's desire" name="message" required></textarea>
+                        </div>
+                        <div class="col-md-4 col-sm-12">
+                            <input type="submit" class="form-control" name="send message" value="To Emerald City">
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-6 col-sm-12">
+                    <div class="contact-image">
+                        <img src="images/contact-1-600x400.jpg" class="img-responsive" alt="The invitation">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>       
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-sm-6">
+                    <div class="footer-info">
+                        <div class="section-title">
+                            <h2>Headquarter</h2>
+                        </div>
+                        <address>
+                            <p>The Emerald Castle<br>Emerald City</p>
+                        </address>
+                       
+                        <div class="copyright-text"> 
+                            <p>Copyright &copy; 2025 Wicked</p>
+                            <p>Template by: <a href="https://www.phpjabbers.com/">PHPJabbers.com</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="footer-info">
+                        <div class="section-title">
+                            <h2>Contact Info</h2>
+                        </div>
+                        <address>
+                            <p>+888-860-0367</p>
+                            <p><a href="https://www.wickedmovie.com/zh-TW">Wicked@movie.com</a></p>
+                        </address>
+                        <div class="footer_menu">
+                            <h2>Quick Links</h2>
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about-us.html">About Us</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-12">
+                    <div class="footer-info newsletter-form">
+                        <div class="section-title">
+                            <h2>Witch/Wizard Signup</h2>
+                        </div>
+                        <div>
+                            <div class="form-group">
+                                <form action="#" method="get">
+                                    <input type="email" class="form-control" placeholder="Enter your email" name="email" id="email" required>
+                                    <input type="submit" class="form-control" name="submit" id="form-submit" value="Apply for Shiz">
+                                </form>
+                                <span><sup>*</sup> Please note - we do not spam your mailbox.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/smoothscroll.js"></script>
+    <script src="js/custom.js"></script>
+
+    <!-- Owl Carousel -->
+    <script>
+    $(document).ready(function(){
+        $(".home-slider").owlCarousel({
+            items: 1,
+            loop: true,
+            autoplay: true,
+            autoplayTimeout: 5000,
+            autoplayHoverPause: true,
+            nav: true,
+            dots: true
+        });
+    });
+    </script>
+
+</body>
+</html>
